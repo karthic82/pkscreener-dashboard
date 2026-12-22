@@ -1,12 +1,12 @@
 {
-  "timestamp": "22 Dec 2026 01:19 AM IST",
+  "timestamp": "22 Dec 2026 03:08 PM IST",
   "date": "2026-12-22",
-  "session": "Pre-Market",
+  "session": "Post-Market",
   "market": {
-    "nifty": 25562.55,
-    "niftyChg": -0.95,
-    "sensex": 83165.62,
-    "sensexChg": -0.89
+    "nifty": 25417.0,
+    "niftyChg": -0.53,
+    "sensex": 82708.84,
+    "sensexChg": -0.55
   },
   "scan_summary": [
     {
